@@ -1,0 +1,6 @@
+Role,Groups
+Correctional Officer,GRP-AllStaff;GRP-CorrectionalOfficers
+Parole Officer,GRP-AllStaff;GRP-ParoleOfficers
+Program Officer,GRP-AllStaff;GRP-Programs
+Admin Staff,GRP-AllStaff;GRP-Admin
+IT Support,GRP-AllStaff;GRP-ITSupport
