@@ -1,0 +1,7 @@
+# Action logs stay on the machine that ran the scripts
+logs/
+*.log
+# Never commit password handouts
+*TempPassword*
+Staff-Lab-Handouts/
+new-accounts-*.csv
